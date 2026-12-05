@@ -1,2 +1,2 @@
 # Maheshwari-Pragati-Mandal
-Database
+Parichay
